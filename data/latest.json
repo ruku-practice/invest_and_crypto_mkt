@@ -128,16 +128,8 @@
     }
   ],
   "news": {
-    "generated_at": "2026-11-28T06:10:12+09:00",
+    "generated_at": "2026-11-29T06:10:14+09:00",
     "items": [
-      {
-        "category": "nikkei",
-        "source": "kabutan",
-        "title": "大幅続伸、ハイテク株を中心に見直し買い",
-        "url": "https://kabutan.jp/news/marketnews/?&b=n202611270951",
-        "published_at": "2026-11-27T16:25:13+09:00",
-        "summary_for_post": "大幅続伸、ハイテク株を中心に見直し買い"
-      },
       {
         "category": "overseas",
         "source": "kabutan",
@@ -157,13 +149,13 @@
       {
         "category": "crypto",
         "source": "coinpost",
-        "title": "「ビットコインバブル」をどう見るか　クリプトアナリストが解説",
-        "url": "https://coinpost.jp/?p=576269",
-        "published_at": "11/28 13:50",
-        "summary_for_post": "「ビットコインバブル」をどう見るか　クリプトアナリストが解説"
+        "title": "米FRB12月利上げ約99％織り込み、実質金利上昇はビットコインと株の重荷に",
+        "url": "https://coinpost.jp/?p=749892",
+        "published_at": "11/28 20:00",
+        "summary_for_post": "米FRB12月利上げ約99％織り込み、実質金利上昇はビットコインと株の重荷に"
       }
     ],
-    "post_text": "・日経平均：大幅続伸、ハイテク株を中心に見直し買い\n・海外：ダウ平均は４日続伸、ＡＩ関連株の買い戻しもあり、ナスダックは大幅反発\n・ドル円：NY外為：ドル一段高、長期金利上昇に連れ\n・クリプト(11/28)：「ビットコインバブル」をどう見るか　クリプトアナリストが解説",
+    "post_text": "",
     "status": "ok"
   }
 }
