@@ -128,42 +128,42 @@
     }
   ],
   "news": {
-    "generated_at": "2026-12-02T06:10:12+09:00",
+    "generated_at": "2026-12-03T06:10:15+09:00",
     "items": [
       {
         "category": "nikkei",
         "source": "kabutan",
-        "title": "4日続伸、米ハイテク株高で上値追い継続",
-        "url": "https://kabutan.jp/news/marketnews/?&b=n202612011147",
-        "published_at": "2026-12-01T18:36:56+09:00",
-        "summary_for_post": "4日続伸、米ハイテク株高で上値追い継続"
+        "title": "5日続伸、上値指向堅持も後場は伸び悩む",
+        "url": "https://kabutan.jp/news/marketnews/?&b=n202612021142",
+        "published_at": "2026-12-02T18:14:41+09:00",
+        "summary_for_post": "5日続伸、上値指向堅持も後場は伸び悩む"
       },
       {
         "category": "overseas",
         "source": "kabutan",
-        "title": "ダウ平均は横ばいで推移、ナスダックも小幅高　ファンＣＥＯの議会証言が始まる＝米国株序盤",
-        "url": "https://kabutan.jp/news/marketnews/?&b=n202612020021",
-        "published_at": "2026-12-02T00:30:00+09:00",
-        "summary_for_post": "ダウ平均は横ばいで推移、ナスダックも小幅高　ファンＣＥＯの議会証言が始まる＝米国株序盤"
+        "title": "ダウ平均は７日続伸の一方、ナスダックは下落　ＡＩ関連株の買戻し一服＝米国株序盤",
+        "url": "https://kabutan.jp/news/marketnews/?&b=n202612030010",
+        "published_at": "2026-12-03T00:36:00+09:00",
+        "summary_for_post": "ダウ平均は７日続伸の一方、ナスダックは下落　ＡＩ関連株の買戻し一服＝米国株序盤"
       },
       {
         "category": "fx",
         "source": "kabutan",
-        "title": "NY外為：ドル・円一段高、160円69銭、米10年債利回り5.05％超え",
-        "url": "https://kabutan.jp/news/marketnews/?&b=n202612020043",
-        "published_at": "2026-12-02T03:30:27+09:00",
-        "summary_for_post": "NY外為：ドル・円一段高、160円69銭、米10年債利回り5.05％超え"
+        "title": "NY外為：円買い優勢、日米財務相会談控え介入警戒も",
+        "url": "https://kabutan.jp/news/marketnews/?&b=n202612030035",
+        "published_at": "2026-12-03T03:34:40+09:00",
+        "summary_for_post": "NY外為：円買い優勢、日米財務相会談控え介入警戒も"
       },
       {
         "category": "crypto",
         "source": "coinpost",
-        "title": "アメリカンビットコイン株価41％高騰、採掘機撤去で最大740億円受領",
-        "url": "https://coinpost.jp/?p=750213",
-        "published_at": "12/02 05:48",
-        "summary_for_post": "アメリカンビットコイン株価41％高騰、採掘機撤去で最大740億円受領"
+        "title": "Fireblocks、ソフトフォーク不要の量子耐性ビットコイン送金方式を公開",
+        "url": "https://coinpost.jp/?p=750391",
+        "published_at": "12/02 22:30",
+        "summary_for_post": "Fireblocks、ソフトフォーク不要の量子耐性ビットコイン送金方式を公開"
       }
     ],
-    "post_text": "・日経平均：4日続伸、米ハイテク株高で上値追い継続\n・海外：ダウ平均は横ばいで推移、ナスダックも小幅高　ファンＣＥＯの議会証言が始まる＝米国株序盤\n・ドル円：NY外為：ドル・円一段高、160円69銭、米10年債利回り5.05％超え\n・クリプト(12/02)：アメリカンビットコイン株価41％高騰、採掘機撤去で最大740億円受領",
+    "post_text": "・日経平均：5日続伸、上値指向堅持も後場は伸び悩む\n・海外：ダウ平均は７日続伸の一方、ナスダックは下落　ＡＩ関連株の買戻し一服＝米国株序盤\n・ドル円：NY外為：円買い優勢、日米財務相会談控え介入警戒も\n・クリプト(12/02)：Fireblocks、ソフトフォーク不要の量子耐性ビットコイン送金方式を公開",
     "status": "ok"
   }
 }
