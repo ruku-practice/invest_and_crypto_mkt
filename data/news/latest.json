@@ -1,39 +1,39 @@
 {
-  "generated_at": "2026-12-04T06:10:14+09:00",
+  "generated_at": "2026-12-05T06:10:11+09:00",
   "items": [
     {
       "category": "nikkei",
       "source": "kabutan",
-      "title": "6日続伸、グーグルDC計画でAI半導体株が高い",
-      "url": "https://kabutan.jp/news/marketnews/?&b=n202612031049",
-      "published_at": "2026-12-03T16:41:51+09:00",
-      "summary_for_post": "6日続伸、グーグルDC計画でAI半導体株が高い"
+      "title": "7日ぶり急反落、AI関連が売られ6万円割れ",
+      "url": "https://kabutan.jp/news/marketnews/?&b=n202612041211",
+      "published_at": "2026-12-04T16:32:05+09:00",
+      "summary_for_post": "7日ぶり急反落、AI関連が売られ6万円割れ"
     },
     {
       "category": "overseas",
       "source": "kabutan",
-      "title": "ダウ平均は８日ぶり反落　ナスダックは横ばい　暗号技術への懸念再燃＝米国株序盤",
-      "url": "https://kabutan.jp/news/marketnews/?&b=n202612040011",
-      "published_at": "2026-12-04T00:53:00+09:00",
-      "summary_for_post": "ダウ平均は８日ぶり反落　ナスダックは横ばい　暗号技術への懸念再燃＝米国株序盤"
+      "title": "ダウ平均は横ばい　ナスダック大幅安　ＡＩ関連への売り再び強まる　米雇用統計は予想外の減少＝米国株序盤",
+      "url": "https://kabutan.jp/news/marketnews/?&b=n202612050016",
+      "published_at": "2026-12-05T00:43:00+09:00",
+      "summary_for_post": "ダウ平均は横ばい　ナスダック大幅安　ＡＩ関連への売り再び強まる　米雇用統計は予想外の減少＝米国株序盤"
     },
     {
       "category": "fx",
       "source": "kabutan",
-      "title": "NY外為：ドル一時買い強まる、米長期金利が5.07％台に上昇",
-      "url": "https://kabutan.jp/news/marketnews/?&b=n202612040045",
-      "published_at": "2026-12-04T05:05:40+09:00",
-      "summary_for_post": "NY外為：ドル一時買い強まる、米長期金利が5.07％台に上昇"
+      "title": "NY外為：ドル全面安、米11月雇用者数が予想外の減少、ポンド・ドル1.30ドル台回復",
+      "url": "https://kabutan.jp/news/marketnews/?&b=n202612041430",
+      "published_at": "2026-12-04T22:38:47+09:00",
+      "summary_for_post": "NY外為：ドル全面安、米11月雇用者数が予想外の減少、ポンド・ドル1.30ドル台回復"
     },
     {
       "category": "crypto",
       "source": "coinpost",
-      "title": "10万ドル迫るビットコイン、クリプトアナリストが解説",
-      "url": "https://coinpost.jp/?p=578239",
-      "published_at": "12/05 10:13",
-      "summary_for_post": "10万ドル迫るビットコイン、クリプトアナリストが解説"
+      "title": "ビットコインが5万ドル割れ、『恐怖・強欲指数』が過去最低水準に　暗号技術巡る不安広がる",
+      "url": "https://coinpost.jp/?p=750809",
+      "published_at": "12/05 05:50",
+      "summary_for_post": "ビットコインが5万ドル割れ、『恐怖・強欲指数』が過去最低水準に　暗号技術巡る不安広がる"
     }
   ],
-  "post_text": "・日経平均：6日続伸、グーグルDC計画でAI半導体株が高い\n・海外：ダウ平均は８日ぶり反落　ナスダックは横ばい　暗号技術への懸念再燃＝米国株序盤\n・ドル円：NY外為：ドル一時買い強まる、米長期金利が5.07％台に上昇\n・クリプト(12/05)：10万ドル迫るビットコイン、クリプトアナリストが解説",
+  "post_text": "・日経平均：7日ぶり急反落、AI関連が売られ6万円割れ\n・海外：ダウ平均は横ばい　ナスダック大幅安　ＡＩ関連への売り再び強まる　米雇用統計は予想外の減少＝米国株序盤\n・ドル円：NY外為：ドル全面安、米11月雇用者数が予想外の減少、ポンド・ドル1.30ドル台回復\n・クリプト(12/05)：ビットコインが5万ドル割れ、『恐怖・強欲指数』が過去最低水準に　暗号技術巡る不安広がる",
   "status": "ok"
 }
