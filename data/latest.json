@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-06T06:00:39+09:00",
-  "display_date": "2026/12/06",
+  "generated_at": "2026-12-07T06:00:47+09:00",
+  "display_date": "2026/12/07",
   "display_time": "06:00",
   "source": "web-fetch",
   "markets": [
@@ -71,11 +71,11 @@
       "name": "BTC",
       "category": "crypto",
       "currency": "JPY",
-      "price": 6939548.0,
-      "display_price": "¥6,939,548",
-      "change_rate": -11.375488502048317,
-      "display_change_rate": "-11.38%",
-      "price_date": "2026/12/06",
+      "price": 7512168.0,
+      "display_price": "¥7,512,168",
+      "change_rate": 8.32161643901124,
+      "display_change_rate": "+8.32%",
+      "price_date": "2026/12/07",
       "status": "ok"
     },
     {
@@ -83,11 +83,11 @@
       "name": "ETH",
       "category": "crypto",
       "currency": "JPY",
-      "price": 212022.0,
-      "display_price": "¥212,022",
-      "change_rate": -14.047820369346281,
-      "display_change_rate": "-14.05%",
-      "price_date": "2026/12/06",
+      "price": 233206.0,
+      "display_price": "¥233,206",
+      "change_rate": 10.109390419795364,
+      "display_change_rate": "+10.11%",
+      "price_date": "2026/12/07",
       "status": "ok"
     },
     {
@@ -95,11 +95,11 @@
       "name": "SOL",
       "category": "crypto",
       "currency": "JPY",
-      "price": 9080.02,
-      "display_price": "¥9,080",
-      "change_rate": -9.339053663503446,
-      "display_change_rate": "-9.34%",
-      "price_date": "2026/12/06",
+      "price": 9998.38,
+      "display_price": "¥9,998",
+      "change_rate": 10.218767793577484,
+      "display_change_rate": "+10.22%",
+      "price_date": "2026/12/07",
       "status": "ok"
     },
     {
@@ -111,7 +111,7 @@
       "display_price": "--",
       "change_rate": null,
       "display_change_rate": "--",
-      "price_date": "2026/12/06",
+      "price_date": "2026/12/07",
       "status": "error"
     },
     {
@@ -119,12 +119,12 @@
       "name": "1億BONSAI",
       "category": "crypto",
       "currency": "JPY",
-      "price": null,
-      "display_price": "--",
-      "change_rate": null,
-      "display_change_rate": "--",
-      "price_date": "2026/12/06",
-      "status": "error"
+      "price": 100.50793134627241,
+      "display_price": "¥101",
+      "change_rate": 0.0,
+      "display_change_rate": "+0.00%",
+      "price_date": "2026/12/07",
+      "status": "ok"
     }
   ],
   "news": {
