@@ -1,21 +1,29 @@
 {
-  "generated_at": "2026-12-07T06:10:19+09:00",
+  "generated_at": "2026-12-08T06:10:20+09:00",
   "items": [
+    {
+      "category": "nikkei",
+      "source": "kabutan",
+      "title": "続落、朝高もAI・半導体関連の一角が売られる",
+      "url": "https://kabutan.jp/news/marketnews/?&b=n202612071263",
+      "published_at": "2026-12-07T18:22:09+09:00",
+      "summary_for_post": "続落、朝高もAI・半導体関連の一角が売られる"
+    },
     {
       "category": "overseas",
       "source": "kabutan",
-      "title": "ダウ平均は続落　ナスダックは大幅安　ＡＩ関連への売り再び強まる　米雇用統計は予想外の減少",
-      "url": "https://kabutan.jp/news/marketnews/?&b=n202612050070",
-      "published_at": "2026-12-05T06:35:00+09:00",
-      "summary_for_post": "ダウ平均は続落　ナスダックは大幅安　ＡＩ関連への売り再び強まる　米雇用統計は予想外の減少"
+      "title": "ダウ平均が３日続落　ナスダックも大幅安　エヌビディア主導で下げ　テスラとスペースＸが協議打ち切り＝米国株序盤",
+      "url": "https://kabutan.jp/news/marketnews/?&b=n202612080012",
+      "published_at": "2026-12-08T00:35:00+09:00",
+      "summary_for_post": "ダウ平均が３日続落　ナスダックも大幅安　エヌビディア主導で下げ　テスラとスペースＸが協議打ち切り＝米国株序盤"
     },
     {
       "category": "fx",
       "source": "kabutan",
-      "title": "NY外為：ドル全面安、米11月雇用者数が予想外の減少、ポンド・ドル1.30ドル台回復",
-      "url": "https://kabutan.jp/news/marketnews/?&b=n202612041430",
-      "published_at": "2026-12-04T22:38:47+09:00",
-      "summary_for_post": "NY外為：ドル全面安、米11月雇用者数が予想外の減少、ポンド・ドル1.30ドル台回復"
+      "title": "NY外為：リスク回避の円買い再燃、ハイテク株安や日銀利上げ観測",
+      "url": "https://kabutan.jp/news/marketnews/?&b=n202612080018",
+      "published_at": "2026-12-08T01:37:32+09:00",
+      "summary_for_post": "NY外為：リスク回避の円買い再燃、ハイテク株安や日銀利上げ観測"
     },
     {
       "category": "crypto",
@@ -26,6 +34,6 @@
       "summary_for_post": "ビットコイン、暗号解読懸念で840万円台　来週のFOMC・CPIが焦点"
     }
   ],
-  "post_text": "",
+  "post_text": "・日経平均：続落、朝高もAI・半導体関連の一角が売られる\n・海外：ダウ平均が３日続落　ナスダックも大幅安　エヌビディア主導で下げ　テスラとスペースＸが協議打ち切り＝米国株序盤\n・ドル円：NY外為：リスク回避の円買い再燃、ハイテク株安や日銀利上げ観測\n・クリプト(12/06)：ビットコイン、暗号解読懸念で840万円台　来週のFOMC・CPIが焦点",
   "status": "ok"
 }
