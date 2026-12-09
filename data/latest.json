@@ -128,42 +128,42 @@
     }
   ],
   "news": {
-    "generated_at": "2026-12-09T06:10:22+09:00",
+    "generated_at": "2026-12-10T06:10:12+09:00",
     "items": [
       {
         "category": "nikkei",
         "source": "kabutan",
-        "title": "3日ぶり反発、半導体株中心に切り返し6万円回復",
-        "url": "https://kabutan.jp/news/marketnews/?&b=n202612081184",
-        "published_at": "2026-12-08T18:16:43+09:00",
-        "summary_for_post": "3日ぶり反発、半導体株中心に切り返し6万円回復"
+        "title": "反落、米半導体株安で終始マイナス圏",
+        "url": "https://kabutan.jp/news/marketnews/?&b=n202612091115",
+        "published_at": "2026-12-09T18:13:38+09:00",
+        "summary_for_post": "反落、米半導体株安で終始マイナス圏"
       },
       {
         "category": "overseas",
         "source": "kabutan",
-        "title": "ダウ平均は小幅に４日続落　ナスダックも伸び悩む展開　エヌビディアが伸び悩む＝米国株序盤",
-        "url": "https://kabutan.jp/news/marketnews/?&b=n202612090019",
-        "published_at": "2026-12-09T00:56:00+09:00",
-        "summary_for_post": "ダウ平均は小幅に４日続落　ナスダックも伸び悩む展開　エヌビディアが伸び悩む＝米国株序盤"
+        "title": "ダウ平均は横ばい　ＦＯＭＣの結果と反応待ち＝米国株序盤",
+        "url": "https://kabutan.jp/news/marketnews/?&b=n202612100023",
+        "published_at": "2026-12-10T01:23:00+09:00",
+        "summary_for_post": "ダウ平均は横ばい　ＦＯＭＣの結果と反応待ち＝米国株序盤"
       },
       {
         "category": "fx",
         "source": "kabutan",
-        "title": "NY外為：ドル売り優勢、仏政局不安後退への期待でユーロ買いも",
-        "url": "https://kabutan.jp/news/marketnews/?&b=n202612090030",
-        "published_at": "2026-12-09T01:32:55+09:00",
-        "summary_for_post": "NY外為：ドル売り優勢、仏政局不安後退への期待でユーロ買いも"
+        "title": "NY外為：ドル・円本日高値更新、FOMCの結果控えドル買い、介入警戒感も",
+        "url": "https://kabutan.jp/news/marketnews/?&b=n202612100042",
+        "published_at": "2026-12-10T03:58:39+09:00",
+        "summary_for_post": "NY外為：ドル・円本日高値更新、FOMCの結果控えドル買い、介入警戒感も"
       },
       {
         "category": "crypto",
         "source": "coinpost",
-        "title": "ビットコイン、暗号解読懸念で840万円台　来週のFOMC・CPIが焦点",
-        "url": "https://coinpost.jp/?p=750757",
-        "published_at": "12/06 11:30",
-        "summary_for_post": "ビットコイン、暗号解読懸念で840万円台　来週のFOMC・CPIが焦点"
+        "title": "米FRBが利上げ、来年さらに2回見込む　ビットコインは一時5万ドル割れ",
+        "url": "https://coinpost.jp/?p=751397",
+        "published_at": "12/10 05:50",
+        "summary_for_post": "米FRBが利上げ、来年さらに2回見込む　ビットコインは一時5万ドル割れ"
       }
     ],
-    "post_text": "・日経平均：3日ぶり反発、半導体株中心に切り返し6万円回復\n・海外：ダウ平均は小幅に４日続落　ナスダックも伸び悩む展開　エヌビディアが伸び悩む＝米国株序盤\n・ドル円：NY外為：ドル売り優勢、仏政局不安後退への期待でユーロ買いも\n・クリプト(12/06)：ビットコイン、暗号解読懸念で840万円台　来週のFOMC・CPIが焦点",
+    "post_text": "・日経平均：反落、米半導体株安で終始マイナス圏\n・海外：ダウ平均は横ばい　ＦＯＭＣの結果と反応待ち＝米国株序盤\n・ドル円：NY外為：ドル・円本日高値更新、FOMCの結果控えドル買い、介入警戒感も\n・クリプト(12/10)：米FRBが利上げ、来年さらに2回見込む　ビットコインは一時5万ドル割れ",
     "status": "ok"
   }
 }
