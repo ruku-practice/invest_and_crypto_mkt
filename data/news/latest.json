@@ -1,39 +1,39 @@
 {
-  "generated_at": "2026-12-10T06:10:12+09:00",
+  "generated_at": "2026-12-11T06:10:18+09:00",
   "items": [
     {
       "category": "nikkei",
       "source": "kabutan",
-      "title": "反落、米半導体株安で終始マイナス圏",
-      "url": "https://kabutan.jp/news/marketnews/?&b=n202612091115",
-      "published_at": "2026-12-09T18:13:38+09:00",
-      "summary_for_post": "反落、米半導体株安で終始マイナス圏"
+      "title": "反発、米半導体株高受け買い優勢",
+      "url": "https://kabutan.jp/news/marketnews/?&b=n202612101061",
+      "published_at": "2026-12-10T17:03:40+09:00",
+      "summary_for_post": "反発、米半導体株高受け買い優勢"
     },
     {
       "category": "overseas",
       "source": "kabutan",
-      "title": "ダウ平均は横ばい　ＦＯＭＣの結果と反応待ち＝米国株序盤",
-      "url": "https://kabutan.jp/news/marketnews/?&b=n202612100023",
-      "published_at": "2026-12-10T01:23:00+09:00",
-      "summary_for_post": "ダウ平均は横ばい　ＦＯＭＣの結果と反応待ち＝米国株序盤"
+      "title": "ダウ平均、一時１０００ドル超下落　予想通りの米ＣＰＩにネガティブな反応＝米国株序盤",
+      "url": "https://kabutan.jp/news/marketnews/?&b=n202612110030",
+      "published_at": "2026-12-11T00:55:00+09:00",
+      "summary_for_post": "ダウ平均、一時１０００ドル超下落　予想通りの米ＣＰＩにネガティブな反応＝米国株序盤"
     },
     {
       "category": "fx",
       "source": "kabutan",
-      "title": "NY外為：ドル・円本日高値更新、FOMCの結果控えドル買い、介入警戒感も",
-      "url": "https://kabutan.jp/news/marketnews/?&b=n202612100042",
-      "published_at": "2026-12-10T03:58:39+09:00",
-      "summary_for_post": "NY外為：ドル・円本日高値更新、FOMCの結果控えドル買い、介入警戒感も"
+      "title": "NY外為：ドル堅調、FRBの追加利上げ観測に伴うドル買い継続",
+      "url": "https://kabutan.jp/news/marketnews/?&b=n202612110100",
+      "published_at": "2026-12-11T05:55:17+09:00",
+      "summary_for_post": "NY外為：ドル堅調、FRBの追加利上げ観測に伴うドル買い継続"
     },
     {
       "category": "crypto",
       "source": "coinpost",
-      "title": "米FRBが利上げ、来年さらに2回見込む　ビットコインは一時5万ドル割れ",
-      "url": "https://coinpost.jp/?p=751397",
-      "published_at": "12/10 05:50",
-      "summary_for_post": "米FRBが利上げ、来年さらに2回見込む　ビットコインは一時5万ドル割れ"
+      "title": "「耐量子化を最優先」イーサリアム開発者、次期更新から非必須項目を除外",
+      "url": "https://coinpost.jp/?p=751659",
+      "published_at": "12/11 06:05",
+      "summary_for_post": "「耐量子化を最優先」イーサリアム開発者、次期更新から非必須項目を除外"
     }
   ],
-  "post_text": "・日経平均：反落、米半導体株安で終始マイナス圏\n・海外：ダウ平均は横ばい　ＦＯＭＣの結果と反応待ち＝米国株序盤\n・ドル円：NY外為：ドル・円本日高値更新、FOMCの結果控えドル買い、介入警戒感も\n・クリプト(12/10)：米FRBが利上げ、来年さらに2回見込む　ビットコインは一時5万ドル割れ",
+  "post_text": "・日経平均：反発、米半導体株高受け買い優勢\n・海外：ダウ平均、一時１０００ドル超下落　予想通りの米ＣＰＩにネガティブな反応＝米国株序盤\n・ドル円：NY外為：ドル堅調、FRBの追加利上げ観測に伴うドル買い継続\n・クリプト(12/11)：「耐量子化を最優先」イーサリアム開発者、次期更新から非必須項目を除外",
   "status": "ok"
 }
