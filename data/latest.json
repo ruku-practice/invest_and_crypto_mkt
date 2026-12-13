@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T06:00:49+09:00",
-  "display_date": "2026/12/13",
+  "generated_at": "2026-12-14T06:00:50+09:00",
+  "display_date": "2026/12/14",
   "display_time": "06:00",
   "source": "web-fetch",
   "markets": [
@@ -71,11 +71,11 @@
       "name": "BTC",
       "category": "crypto",
       "currency": "JPY",
-      "price": 7716418.0,
-      "display_price": "¥7,716,418",
-      "change_rate": 2.9009160348473193,
-      "display_change_rate": "+2.90%",
-      "price_date": "2026/12/13",
+      "price": 7740239.0,
+      "display_price": "¥7,740,239",
+      "change_rate": 0.3326819588778032,
+      "display_change_rate": "+0.33%",
+      "price_date": "2026/12/14",
       "status": "ok"
     },
     {
@@ -83,11 +83,11 @@
       "name": "ETH",
       "category": "crypto",
       "currency": "JPY",
-      "price": 236125.0,
-      "display_price": "¥236,125",
-      "change_rate": 1.9515457740695858,
-      "display_change_rate": "+1.95%",
-      "price_date": "2026/12/13",
+      "price": 238565.0,
+      "display_price": "¥238,565",
+      "change_rate": 1.048504296058191,
+      "display_change_rate": "+1.05%",
+      "price_date": "2026/12/14",
       "status": "ok"
     },
     {
@@ -95,11 +95,11 @@
       "name": "SOL",
       "category": "crypto",
       "currency": "JPY",
-      "price": 9282.24,
-      "display_price": "¥9,282",
-      "change_rate": 2.627285655619509,
-      "display_change_rate": "+2.63%",
-      "price_date": "2026/12/13",
+      "price": 9357.97,
+      "display_price": "¥9,358",
+      "change_rate": 0.8289388759105532,
+      "display_change_rate": "+0.83%",
+      "price_date": "2026/12/14",
       "status": "ok"
     },
     {
@@ -111,7 +111,7 @@
       "display_price": "--",
       "change_rate": null,
       "display_change_rate": "--",
-      "price_date": "2026/12/13",
+      "price_date": "2026/12/14",
       "status": "error"
     },
     {
@@ -119,11 +119,11 @@
       "name": "1億BONSAI",
       "category": "crypto",
       "currency": "JPY",
-      "price": 83.86319986463498,
-      "display_price": "¥84",
+      "price": 85.05886184618846,
+      "display_price": "¥85",
       "change_rate": 0.0,
       "display_change_rate": "+0.00%",
-      "price_date": "2026/12/13",
+      "price_date": "2026/12/14",
       "status": "ok"
     }
   ],
