@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T06:00:50+09:00",
-  "display_date": "2026/12/14",
+  "generated_at": "2026-12-15T06:00:40+09:00",
+  "display_date": "2026/12/15",
   "display_time": "06:00",
   "source": "web-fetch",
   "markets": [
@@ -9,11 +9,11 @@
       "name": "日経225",
       "category": "index",
       "currency": "JPY",
-      "price": 57564.609375,
-      "display_price": "¥57,565",
-      "change_rate": -3.760705216963456,
-      "display_change_rate": "-3.76%",
-      "price_date": "2026/12/11",
+      "price": 58678.828125,
+      "display_price": "¥58,679",
+      "change_rate": 1.9355968225920117,
+      "display_change_rate": "+1.94%",
+      "price_date": "2026/12/14",
       "status": "ok"
     },
     {
@@ -21,11 +21,11 @@
       "name": "NYダウ",
       "category": "index",
       "currency": "USD",
-      "price": 48993.87890625,
-      "display_price": "$48,993.88",
-      "change_rate": -0.3147820476474439,
-      "display_change_rate": "-0.31%",
-      "price_date": "2026/12/11",
+      "price": 48499.4296875,
+      "display_price": "$48,499.43",
+      "change_rate": -1.0092061085755888,
+      "display_change_rate": "-1.01%",
+      "price_date": "2026/12/14",
       "status": "ok"
     },
     {
@@ -33,11 +33,11 @@
       "name": "S&P500",
       "category": "index",
       "currency": "USD",
-      "price": 7066.169921875,
-      "display_price": "$7,066.17",
-      "change_rate": 0.2781509038466634,
-      "display_change_rate": "+0.28%",
-      "price_date": "2026/12/11",
+      "price": 6984.4599609375,
+      "display_price": "$6,984.46",
+      "change_rate": -1.1563543169907042,
+      "display_change_rate": "-1.16%",
+      "price_date": "2026/12/14",
       "status": "ok"
     },
     {
@@ -45,11 +45,11 @@
       "name": "NYSE FANG+",
       "category": "index",
       "currency": "USD",
-      "price": 16649.119140625,
-      "display_price": "$16,649.12",
-      "change_rate": 2.3485411067333706,
-      "display_change_rate": "+2.35%",
-      "price_date": "2026/12/11",
+      "price": 16424.1015625,
+      "display_price": "$16,424.10",
+      "change_rate": -1.3515284275667283,
+      "display_change_rate": "-1.35%",
+      "price_date": "2026/12/14",
       "status": "ok"
     },
     {
@@ -57,11 +57,11 @@
       "name": "ドル円",
       "category": "fx",
       "currency": "JPY",
-      "price": 161.55999755859375,
+      "price": 161.76300048828125,
       "display_price": "¥162",
-      "change_rate": 0.28927423424733867,
-      "display_change_rate": "+0.29%",
-      "price_date": "2026/12/11",
+      "change_rate": 0.12565172861795926,
+      "display_change_rate": "+0.13%",
+      "price_date": "2026/12/14",
       "status": "ok"
     }
   ],
@@ -71,11 +71,11 @@
       "name": "BTC",
       "category": "crypto",
       "currency": "JPY",
-      "price": 7740239.0,
-      "display_price": "¥7,740,239",
-      "change_rate": 0.3326819588778032,
-      "display_change_rate": "+0.33%",
-      "price_date": "2026/12/14",
+      "price": 7527175.0,
+      "display_price": "¥7,527,175",
+      "change_rate": -2.6398953315283378,
+      "display_change_rate": "-2.64%",
+      "price_date": "2026/12/15",
       "status": "ok"
     },
     {
@@ -83,11 +83,11 @@
       "name": "ETH",
       "category": "crypto",
       "currency": "JPY",
-      "price": 238565.0,
-      "display_price": "¥238,565",
-      "change_rate": 1.048504296058191,
-      "display_change_rate": "+1.05%",
-      "price_date": "2026/12/14",
+      "price": 231748.0,
+      "display_price": "¥231,748",
+      "change_rate": -2.829891047920869,
+      "display_change_rate": "-2.83%",
+      "price_date": "2026/12/15",
       "status": "ok"
     },
     {
@@ -95,11 +95,11 @@
       "name": "SOL",
       "category": "crypto",
       "currency": "JPY",
-      "price": 9357.97,
-      "display_price": "¥9,358",
-      "change_rate": 0.8289388759105532,
-      "display_change_rate": "+0.83%",
-      "price_date": "2026/12/14",
+      "price": 9132.18,
+      "display_price": "¥9,132",
+      "change_rate": -2.329895415207906,
+      "display_change_rate": "-2.33%",
+      "price_date": "2026/12/15",
       "status": "ok"
     },
     {
@@ -111,7 +111,7 @@
       "display_price": "--",
       "change_rate": null,
       "display_change_rate": "--",
-      "price_date": "2026/12/14",
+      "price_date": "2026/12/15",
       "status": "error"
     },
     {
@@ -119,11 +119,11 @@
       "name": "1億BONSAI",
       "category": "crypto",
       "currency": "JPY",
-      "price": 85.05886184618846,
-      "display_price": "¥85",
+      "price": 83.36854119769569,
+      "display_price": "¥83",
       "change_rate": 0.0,
       "display_change_rate": "+0.00%",
-      "price_date": "2026/12/14",
+      "price_date": "2026/12/15",
       "status": "ok"
     }
   ],
