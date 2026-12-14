@@ -128,23 +128,31 @@
     }
   ],
   "news": {
-    "generated_at": "2026-12-14T06:10:11+09:00",
+    "generated_at": "2026-12-15T06:10:14+09:00",
     "items": [
+      {
+        "category": "nikkei",
+        "source": "kabutan",
+        "title": "大幅反発、AI・半導体関連中心に切り返す",
+        "url": "https://kabutan.jp/news/marketnews/?&b=n202612140972",
+        "published_at": "2026-12-14T16:59:22+09:00",
+        "summary_for_post": "大幅反発、AI・半導体関連中心に切り返す"
+      },
       {
         "category": "overseas",
         "source": "kabutan",
-        "title": "ダウ平均は一時プラス圏も、終盤マイナス圏に沈む",
-        "url": "https://kabutan.jp/news/marketnews/?&b=n202612120054",
-        "published_at": "2026-12-12T06:37:00+09:00",
-        "summary_for_post": "ダウ平均は一時プラス圏も、終盤マイナス圏に沈む"
+        "title": "ダウ平均は４日ぶり反発　ＡＩ関連への買い戻し継続＝米国株序盤",
+        "url": "https://kabutan.jp/news/marketnews/?&b=n202612150011",
+        "published_at": "2026-12-15T00:31:00+09:00",
+        "summary_for_post": "ダウ平均は４日ぶり反発　ＡＩ関連への買い戻し継続＝米国株序盤"
       },
       {
         "category": "fx",
         "source": "kabutan",
-        "title": "NY外為：ドル続伸、米金融引き締め継続を意識",
-        "url": "https://kabutan.jp/news/marketnews/?&b=n202612120029",
-        "published_at": "2026-12-12T02:31:33+09:00",
-        "summary_for_post": "NY外為：ドル続伸、米金融引き締め継続を意識"
+        "title": "NY外為：円安値から反発、当局の円安是正介入警戒",
+        "url": "https://kabutan.jp/news/marketnews/?&b=n202612150051",
+        "published_at": "2026-12-15T03:28:29+09:00",
+        "summary_for_post": "NY外為：円安値から反発、当局の円安是正介入警戒"
       },
       {
         "category": "crypto",
@@ -155,7 +163,7 @@
         "summary_for_post": "ビットコイン、暗号解読懸念後退も上げ幅失う　焦点はAI投資に"
       }
     ],
-    "post_text": "",
+    "post_text": "・日経平均：大幅反発、AI・半導体関連中心に切り返す\n・海外：ダウ平均は４日ぶり反発　ＡＩ関連への買い戻し継続＝米国株序盤\n・ドル円：NY外為：円安値から反発、当局の円安是正介入警戒\n・クリプト(12/13)：ビットコイン、暗号解読懸念後退も上げ幅失う　焦点はAI投資に",
     "status": "ok"
   }
 }
