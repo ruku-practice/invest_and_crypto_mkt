@@ -128,23 +128,23 @@
     }
   ],
   "news": {
-    "generated_at": "2026-12-17T06:10:21+09:00",
+    "generated_at": "2026-12-18T06:10:09+09:00",
     "items": [
       {
         "category": "nikkei",
         "source": "kabutan",
-        "title": "続落、一時大幅安もAI関連の一角に買い戻し",
-        "url": "https://kabutan.jp/news/marketnews/?&b=n202612161185",
-        "published_at": "2026-12-16T18:25:11+09:00",
-        "summary_for_post": "続落、一時大幅安もAI関連の一角に買い戻し"
+        "title": "大幅反発、AI・半導体関連中心に買い優勢",
+        "url": "https://kabutan.jp/news/marketnews/?&b=n202612170978",
+        "published_at": "2026-12-17T16:39:28+09:00",
+        "summary_for_post": "大幅反発、AI・半導体関連中心に買い優勢"
       },
       {
         "category": "overseas",
         "source": "kabutan",
-        "title": "ダウ平均は６日続落も、ナスダックはプラス圏で推移＝米国株序盤",
-        "url": "https://kabutan.jp/news/marketnews/?&b=n202612170016",
-        "published_at": "2026-12-17T00:54:00+09:00",
-        "summary_for_post": "ダウ平均は６日続落も、ナスダックはプラス圏で推移＝米国株序盤"
+        "title": "ダウ平均は大幅高　ナスダックも３．５％急伸　前日の切り返しに勇気づけられる＝米国株序盤",
+        "url": "https://kabutan.jp/news/marketnews/?&b=n202612180033",
+        "published_at": "2026-12-18T01:35:00+09:00",
+        "summary_for_post": "ダウ平均は大幅高　ナスダックも３．５％急伸　前日の切り返しに勇気づけられる＝米国株序盤"
       },
       {
         "category": "fx",
@@ -157,13 +157,13 @@
       {
         "category": "crypto",
         "source": "coinpost",
-        "title": "ビットコインのマイナー赤字示すプエル倍数0.6、底値形成か＝アナリスト",
-        "url": "https://coinpost.jp/?p=752488",
-        "published_at": "12/16 22:00",
-        "summary_for_post": "ビットコインのマイナー赤字示すプエル倍数0.6、底値形成か＝アナリスト"
+        "title": "ビットコイン下落要因とヘイズ氏の予想をクリプトアナリストが解説",
+        "url": "https://coinpost.jp/?p=582265",
+        "published_at": "12/19 09:05",
+        "summary_for_post": "ビットコイン下落要因とヘイズ氏の予想をクリプトアナリストが解説"
       }
     ],
-    "post_text": "・日経平均：続落、一時大幅安もAI関連の一角に買い戻し\n・海外：ダウ平均は６日続落も、ナスダックはプラス圏で推移＝米国株序盤\n・ドル円：NY外為：ドル高値探る、米長期金利上昇\n・クリプト(12/16)：ビットコインのマイナー赤字示すプエル倍数0.6、底値形成か＝アナリスト",
+    "post_text": "・日経平均：大幅反発、AI・半導体関連中心に買い優勢\n・海外：ダウ平均は大幅高　ナスダックも３．５％急伸　前日の切り返しに勇気づけられる＝米国株序盤\n・ドル円：NY外為：ドル高値探る、米長期金利上昇\n・クリプト(12/19)：ビットコイン下落要因とヘイズ氏の予想をクリプトアナリストが解説",
     "status": "ok"
   }
 }
