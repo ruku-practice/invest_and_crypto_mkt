@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-18T06:10:09+09:00",
+  "generated_at": "2026-12-19T06:10:11+09:00",
   "items": [
     {
       "category": "nikkei",
       "source": "kabutan",
-      "title": "大幅反発、AI・半導体関連中心に買い優勢",
-      "url": "https://kabutan.jp/news/marketnews/?&b=n202612170978",
-      "published_at": "2026-12-17T16:39:28+09:00",
-      "summary_for_post": "大幅反発、AI・半導体関連中心に買い優勢"
+      "title": "続伸、AI・半導体関連が買われ6万円台回復",
+      "url": "https://kabutan.jp/news/marketnews/?&b=n202612181075",
+      "published_at": "2026-12-18T16:19:21+09:00",
+      "summary_for_post": "続伸、AI・半導体関連が買われ6万円台回復"
     },
     {
       "category": "overseas",
       "source": "kabutan",
-      "title": "ダウ平均は大幅高　ナスダックも３．５％急伸　前日の切り返しに勇気づけられる＝米国株序盤",
-      "url": "https://kabutan.jp/news/marketnews/?&b=n202612180033",
-      "published_at": "2026-12-18T01:35:00+09:00",
-      "summary_for_post": "ダウ平均は大幅高　ナスダックも３．５％急伸　前日の切り返しに勇気づけられる＝米国株序盤"
+      "title": "ダウ平均は３日続伸　週間で上昇の見通し　クリスマスラリーへの期待も＝米国株序盤",
+      "url": "https://kabutan.jp/news/marketnews/?&b=n202612190027",
+      "published_at": "2026-12-19T01:02:00+09:00",
+      "summary_for_post": "ダウ平均は３日続伸　週間で上昇の見通し　クリスマスラリーへの期待も＝米国株序盤"
     },
     {
       "category": "fx",
       "source": "kabutan",
-      "title": "NY外為：ドル高値探る、米長期金利上昇",
-      "url": "https://kabutan.jp/news/marketnews/?&b=n202612170044",
-      "published_at": "2026-12-17T03:48:48+09:00",
-      "summary_for_post": "NY外為：ドル高値探る、米長期金利上昇"
+      "title": "NY外為：円買い限定的、日銀利上げ決定も7対2の決定で不透明感",
+      "url": "https://kabutan.jp/news/marketnews/?&b=n202612190053",
+      "published_at": "2026-12-19T03:17:36+09:00",
+      "summary_for_post": "NY外為：円買い限定的、日銀利上げ決定も7対2の決定で不透明感"
     },
     {
       "category": "crypto",
@@ -34,6 +34,6 @@
       "summary_for_post": "ビットコイン下落要因とヘイズ氏の予想をクリプトアナリストが解説"
     }
   ],
-  "post_text": "・日経平均：大幅反発、AI・半導体関連中心に買い優勢\n・海外：ダウ平均は大幅高　ナスダックも３．５％急伸　前日の切り返しに勇気づけられる＝米国株序盤\n・ドル円：NY外為：ドル高値探る、米長期金利上昇\n・クリプト(12/19)：ビットコイン下落要因とヘイズ氏の予想をクリプトアナリストが解説",
+  "post_text": "・日経平均：続伸、AI・半導体関連が買われ6万円台回復\n・海外：ダウ平均は３日続伸　週間で上昇の見通し　クリスマスラリーへの期待も＝米国株序盤\n・ドル円：NY外為：円買い限定的、日銀利上げ決定も7対2の決定で不透明感\n・クリプト(12/19)：ビットコイン下落要因とヘイズ氏の予想をクリプトアナリストが解説",
   "status": "ok"
 }
