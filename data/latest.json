@@ -128,23 +128,15 @@
     }
   ],
   "news": {
-    "generated_at": "2026-12-19T06:10:11+09:00",
+    "generated_at": "2026-12-20T06:10:19+09:00",
     "items": [
-      {
-        "category": "nikkei",
-        "source": "kabutan",
-        "title": "続伸、AI・半導体関連が買われ6万円台回復",
-        "url": "https://kabutan.jp/news/marketnews/?&b=n202612181075",
-        "published_at": "2026-12-18T16:19:21+09:00",
-        "summary_for_post": "続伸、AI・半導体関連が買われ6万円台回復"
-      },
       {
         "category": "overseas",
         "source": "kabutan",
-        "title": "ダウ平均は３日続伸　週間で上昇の見通し　クリスマスラリーへの期待も＝米国株序盤",
-        "url": "https://kabutan.jp/news/marketnews/?&b=n202612190027",
-        "published_at": "2026-12-19T01:02:00+09:00",
-        "summary_for_post": "ダウ平均は３日続伸　週間で上昇の見通し　クリスマスラリーへの期待も＝米国株序盤"
+        "title": "ダウ平均は大幅に３日続伸　週間で上昇　クリスマスラリーへの期待も",
+        "url": "https://kabutan.jp/news/marketnews/?&b=n202612190081",
+        "published_at": "2026-12-19T06:31:00+09:00",
+        "summary_for_post": "ダウ平均は大幅に３日続伸　週間で上昇　クリスマスラリーへの期待も"
       },
       {
         "category": "fx",
@@ -157,13 +149,13 @@
       {
         "category": "crypto",
         "source": "coinpost",
-        "title": "ビットコイン下落要因とヘイズ氏の予想をクリプトアナリストが解説",
-        "url": "https://coinpost.jp/?p=582265",
-        "published_at": "12/19 09:05",
-        "summary_for_post": "ビットコイン下落要因とヘイズ氏の予想をクリプトアナリストが解説"
+        "title": "ヴァンエック、ビットコインの12か月見通しは「慎重ながら楽観的」 耐量子化の進展が焦点",
+        "url": "https://coinpost.jp/?p=752863",
+        "published_at": "12/19 20:00",
+        "summary_for_post": "ヴァンエック、ビットコインの12か月見通しは「慎重ながら楽観的」 耐量子化の進展が焦点"
       }
     ],
-    "post_text": "・日経平均：続伸、AI・半導体関連が買われ6万円台回復\n・海外：ダウ平均は３日続伸　週間で上昇の見通し　クリスマスラリーへの期待も＝米国株序盤\n・ドル円：NY外為：円買い限定的、日銀利上げ決定も7対2の決定で不透明感\n・クリプト(12/19)：ビットコイン下落要因とヘイズ氏の予想をクリプトアナリストが解説",
+    "post_text": "",
     "status": "ok"
   }
 }
