@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20T06:00:39+09:00",
-  "display_date": "2026/12/20",
+  "generated_at": "2026-12-21T06:00:30+09:00",
+  "display_date": "2026/12/21",
   "display_time": "06:00",
   "source": "web-fetch",
   "markets": [
@@ -71,11 +71,11 @@
       "name": "BTC",
       "category": "crypto",
       "currency": "JPY",
-      "price": 7598011.0,
-      "display_price": "¥7,598,011",
-      "change_rate": 2.9017293554681025,
-      "display_change_rate": "+2.90%",
-      "price_date": "2026/12/20",
+      "price": 7532926.0,
+      "display_price": "¥7,532,926",
+      "change_rate": -0.8222320763222715,
+      "display_change_rate": "-0.82%",
+      "price_date": "2026/12/21",
       "status": "ok"
     },
     {
@@ -83,11 +83,11 @@
       "name": "ETH",
       "category": "crypto",
       "currency": "JPY",
-      "price": 250454.0,
-      "display_price": "¥250,454",
-      "change_rate": 3.4133758666647878,
-      "display_change_rate": "+3.41%",
-      "price_date": "2026/12/20",
+      "price": 249757.0,
+      "display_price": "¥249,757",
+      "change_rate": -0.25583624799818194,
+      "display_change_rate": "-0.26%",
+      "price_date": "2026/12/21",
       "status": "ok"
     },
     {
@@ -95,11 +95,11 @@
       "name": "SOL",
       "category": "crypto",
       "currency": "JPY",
-      "price": 9682.81,
-      "display_price": "¥9,683",
-      "change_rate": 4.43093708516991,
-      "display_change_rate": "+4.43%",
-      "price_date": "2026/12/20",
+      "price": 9710.55,
+      "display_price": "¥9,711",
+      "change_rate": 0.32061988832436306,
+      "display_change_rate": "+0.32%",
+      "price_date": "2026/12/21",
       "status": "ok"
     },
     {
@@ -107,11 +107,11 @@
       "name": "GCHO",
       "category": "crypto",
       "currency": "JPY",
-      "price": 0.025502319196252017,
-      "display_price": "¥0.0255",
+      "price": 0.022045242040937676,
+      "display_price": "¥0.022",
       "change_rate": null,
       "display_change_rate": "--",
-      "price_date": "2026/12/20",
+      "price_date": "2026/12/21",
       "status": "ok"
     },
     {
@@ -119,11 +119,11 @@
       "name": "1億BONSAI",
       "category": "crypto",
       "currency": "JPY",
-      "price": 83.3944465974113,
-      "display_price": "¥83",
+      "price": 83.8299809048605,
+      "display_price": "¥84",
       "change_rate": 0.0,
       "display_change_rate": "+0.00%",
-      "price_date": "2026/12/20",
+      "price_date": "2026/12/21",
       "status": "ok"
     }
   ],
