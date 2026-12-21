@@ -1,21 +1,29 @@
 {
-  "generated_at": "2026-12-21T06:10:12+09:00",
+  "generated_at": "2026-12-22T06:10:19+09:00",
   "items": [
+    {
+      "category": "nikkei",
+      "source": "kabutan",
+      "title": "3日続伸、米株高を受けリスク選好の買い優勢",
+      "url": "https://kabutan.jp/news/marketnews/?&b=n202612211123",
+      "published_at": "2026-12-21T18:14:14+09:00",
+      "summary_for_post": "3日続伸、米株高を受けリスク選好の買い優勢"
+    },
     {
       "category": "overseas",
       "source": "kabutan",
-      "title": "ダウ平均は大幅に３日続伸　週間で上昇　クリスマスラリーへの期待も",
-      "url": "https://kabutan.jp/news/marketnews/?&b=n202612190081",
-      "published_at": "2026-12-19T06:31:00+09:00",
-      "summary_for_post": "ダウ平均は大幅に３日続伸　週間で上昇　クリスマスラリーへの期待も"
+      "title": "ダウ平均は４日続伸　先週の上昇の流れ継続＝米国株序盤",
+      "url": "https://kabutan.jp/news/marketnews/?&b=n202612220009",
+      "published_at": "2026-12-22T00:34:00+09:00",
+      "summary_for_post": "ダウ平均は４日続伸　先週の上昇の流れ継続＝米国株序盤"
     },
     {
       "category": "fx",
       "source": "kabutan",
-      "title": "NY外為：円買い限定的、日銀利上げ決定も7対2の決定で不透明感",
-      "url": "https://kabutan.jp/news/marketnews/?&b=n202612190053",
-      "published_at": "2026-12-19T03:17:36+09:00",
-      "summary_for_post": "NY外為：円買い限定的、日銀利上げ決定も7対2の決定で不透明感"
+      "title": "NY外為：加ドル続伸、原油先高観が根強く、米・イスラエル首脳会談控え",
+      "url": "https://kabutan.jp/news/marketnews/?&b=n202612220032",
+      "published_at": "2026-12-22T03:49:41+09:00",
+      "summary_for_post": "NY外為：加ドル続伸、原油先高観が根強く、米・イスラエル首脳会談控え"
     },
     {
       "category": "crypto",
@@ -26,6 +34,6 @@
       "summary_for_post": "ビットコイン、一時700万円割れ　マイクロン決算と23日PCE発表が焦点"
     }
   ],
-  "post_text": "",
+  "post_text": "・日経平均：3日続伸、米株高を受けリスク選好の買い優勢\n・海外：ダウ平均は４日続伸　先週の上昇の流れ継続＝米国株序盤\n・ドル円：NY外為：加ドル続伸、原油先高観が根強く、米・イスラエル首脳会談控え\n・クリプト(12/20)：ビットコイン、一時700万円割れ　マイクロン決算と23日PCE発表が焦点",
   "status": "ok"
 }
