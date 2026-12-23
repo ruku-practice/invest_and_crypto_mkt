@@ -1,39 +1,39 @@
 {
-  "generated_at": "2026-12-23T06:10:26+09:00",
+  "generated_at": "2026-12-24T06:10:13+09:00",
   "items": [
     {
       "category": "nikkei",
       "source": "kabutan",
-      "title": "4日ぶり反落、AI関連株の一角が売られる",
-      "url": "https://kabutan.jp/news/marketnews/?&b=n202612221294",
-      "published_at": "2026-12-22T18:16:17+09:00",
-      "summary_for_post": "4日ぶり反落、AI関連株の一角が売られる"
+      "title": "大幅続落、AI・半導体関連を中心に売り優勢",
+      "url": "https://kabutan.jp/news/marketnews/?&b=n202612231091",
+      "published_at": "2026-12-23T17:13:43+09:00",
+      "summary_for_post": "大幅続落、AI・半導体関連を中心に売り優勢"
     },
     {
       "category": "overseas",
       "source": "kabutan",
-      "title": "ダウ平均は横ばい　ナスダックは大幅安　半導体に売り強まる＝米国株序盤",
-      "url": "https://kabutan.jp/news/marketnews/?&b=n202612230017",
-      "published_at": "2026-12-23T00:57:00+09:00",
-      "summary_for_post": "ダウ平均は横ばい　ナスダックは大幅安　半導体に売り強まる＝米国株序盤"
+      "title": "ダウ平均は小幅高　ＰＣＥ価格指数はＦＲＢの１月利上げの見方温存＝米国株序盤",
+      "url": "https://kabutan.jp/news/marketnews/?&b=n202612240014",
+      "published_at": "2026-12-24T00:57:00+09:00",
+      "summary_for_post": "ダウ平均は小幅高　ＰＣＥ価格指数はＦＲＢの１月利上げの見方温存＝米国株序盤"
     },
     {
       "category": "fx",
       "source": "kabutan",
-      "title": "NY外為：ドル底堅い、米20年債入札は順調",
-      "url": "https://kabutan.jp/news/marketnews/?&b=n202612230041",
-      "published_at": "2026-12-23T03:30:54+09:00",
-      "summary_for_post": "NY外為：ドル底堅い、米20年債入札は順調"
+      "title": "NY外為：ドル・円162円手前から一時円買い加速、円安是正介入警戒も",
+      "url": "https://kabutan.jp/news/marketnews/?&b=n202612240035",
+      "published_at": "2026-12-24T03:41:23+09:00",
+      "summary_for_post": "NY外為：ドル・円162円手前から一時円買い加速、円安是正介入警戒も"
     },
     {
       "category": "crypto",
       "source": "coinpost",
-      "title": "ビットコイン、一時700万円割れ　マイクロン決算と23日PCE発表が焦点",
-      "url": "https://coinpost.jp/?p=752710",
-      "published_at": "12/20 11:30",
-      "summary_for_post": "ビットコイン、一時700万円割れ　マイクロン決算と23日PCE発表が焦点"
+      "title": "アンソロピックのAI、ビットコイン量子攻撃対策の旧案に抜け道を指摘　改訂版で解消",
+      "url": "https://coinpost.jp/?p=753427",
+      "published_at": "12/24 05:50",
+      "summary_for_post": "アンソロピックのAI、ビットコイン量子攻撃対策の旧案に抜け道を指摘　改訂版で解消"
     }
   ],
-  "post_text": "・日経平均：4日ぶり反落、AI関連株の一角が売られる\n・海外：ダウ平均は横ばい　ナスダックは大幅安　半導体に売り強まる＝米国株序盤\n・ドル円：NY外為：ドル底堅い、米20年債入札は順調\n・クリプト(12/20)：ビットコイン、一時700万円割れ　マイクロン決算と23日PCE発表が焦点",
+  "post_text": "・日経平均：大幅続落、AI・半導体関連を中心に売り優勢\n・海外：ダウ平均は小幅高　ＰＣＥ価格指数はＦＲＢの１月利上げの見方温存＝米国株序盤\n・ドル円：NY外為：ドル・円162円手前から一時円買い加速、円安是正介入警戒も\n・クリプト(12/24)：アンソロピックのAI、ビットコイン量子攻撃対策の旧案に抜け道を指摘　改訂版で解消",
   "status": "ok"
 }
