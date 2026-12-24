@@ -1,39 +1,39 @@
 {
-  "generated_at": "2026-12-24T06:10:13+09:00",
+  "generated_at": "2026-12-25T06:10:12+09:00",
   "items": [
     {
       "category": "nikkei",
       "source": "kabutan",
-      "title": "大幅続落、AI・半導体関連を中心に売り優勢",
-      "url": "https://kabutan.jp/news/marketnews/?&b=n202612231091",
-      "published_at": "2026-12-23T17:13:43+09:00",
-      "summary_for_post": "大幅続落、AI・半導体関連を中心に売り優勢"
+      "title": "3日ぶり反発、米株高を受け幅広く買われる",
+      "url": "https://kabutan.jp/news/marketnews/?&b=n202612241033",
+      "published_at": "2026-12-24T16:41:50+09:00",
+      "summary_for_post": "3日ぶり反発、米株高を受け幅広く買われる"
     },
     {
       "category": "overseas",
       "source": "kabutan",
-      "title": "ダウ平均は小幅高　ＰＣＥ価格指数はＦＲＢの１月利上げの見方温存＝米国株序盤",
-      "url": "https://kabutan.jp/news/marketnews/?&b=n202612240014",
-      "published_at": "2026-12-24T00:57:00+09:00",
-      "summary_for_post": "ダウ平均は小幅高　ＰＣＥ価格指数はＦＲＢの１月利上げの見方温存＝米国株序盤"
+      "title": "ダウ平均の終値は５万０５３９．１５ドル　４３２．６９ドル高　本日は短縮取引",
+      "url": "https://kabutan.jp/news/marketnews/?&b=n202612250034",
+      "published_at": "2026-12-25T03:22:00+09:00",
+      "summary_for_post": "ダウ平均の終値は５万０５３９．１５ドル　４３２．６９ドル高　本日は短縮取引"
     },
     {
       "category": "fx",
       "source": "kabutan",
-      "title": "NY外為：ドル・円162円手前から一時円買い加速、円安是正介入警戒も",
-      "url": "https://kabutan.jp/news/marketnews/?&b=n202612240035",
-      "published_at": "2026-12-24T03:41:23+09:00",
-      "summary_for_post": "NY外為：ドル・円162円手前から一時円買い加速、円安是正介入警戒も"
+      "title": "NY外為：ドル軟調推移維持、株式市場は終了、債券も短縮取引",
+      "url": "https://kabutan.jp/news/marketnews/?&b=n202612250035",
+      "published_at": "2026-12-25T03:34:12+09:00",
+      "summary_for_post": "NY外為：ドル軟調推移維持、株式市場は終了、債券も短縮取引"
     },
     {
       "category": "crypto",
       "source": "coinpost",
-      "title": "アンソロピックのAI、ビットコイン量子攻撃対策の旧案に抜け道を指摘　改訂版で解消",
-      "url": "https://coinpost.jp/?p=753427",
-      "published_at": "12/24 05:50",
-      "summary_for_post": "アンソロピックのAI、ビットコイン量子攻撃対策の旧案に抜け道を指摘　改訂版で解消"
+      "title": "XRPやソラナの現物ETFは2026年も流入超、ビットコインは1.2億兆円流出",
+      "url": "https://coinpost.jp/?p=753642",
+      "published_at": "12/25 06:00",
+      "summary_for_post": "XRPやソラナの現物ETFは2026年も流入超、ビットコインは1.2億兆円流出"
     }
   ],
-  "post_text": "・日経平均：大幅続落、AI・半導体関連を中心に売り優勢\n・海外：ダウ平均は小幅高　ＰＣＥ価格指数はＦＲＢの１月利上げの見方温存＝米国株序盤\n・ドル円：NY外為：ドル・円162円手前から一時円買い加速、円安是正介入警戒も\n・クリプト(12/24)：アンソロピックのAI、ビットコイン量子攻撃対策の旧案に抜け道を指摘　改訂版で解消",
+  "post_text": "・日経平均：3日ぶり反発、米株高を受け幅広く買われる\n・海外：ダウ平均の終値は５万０５３９．１５ドル　４３２．６９ドル高　本日は短縮取引\n・ドル円：NY外為：ドル軟調推移維持、株式市場は終了、債券も短縮取引\n・クリプト(12/25)：XRPやソラナの現物ETFは2026年も流入超、ビットコインは1.2億兆円流出",
   "status": "ok"
 }
