@@ -1,21 +1,13 @@
 {
-  "generated_at": "2026-12-25T06:10:12+09:00",
+  "generated_at": "2026-12-26T06:10:19+09:00",
   "items": [
     {
       "category": "nikkei",
       "source": "kabutan",
-      "title": "3日ぶり反発、米株高を受け幅広く買われる",
-      "url": "https://kabutan.jp/news/marketnews/?&b=n202612241033",
-      "published_at": "2026-12-24T16:41:50+09:00",
-      "summary_for_post": "3日ぶり反発、米株高を受け幅広く買われる"
-    },
-    {
-      "category": "overseas",
-      "source": "kabutan",
-      "title": "ダウ平均の終値は５万０５３９．１５ドル　４３２．６９ドル高　本日は短縮取引",
-      "url": "https://kabutan.jp/news/marketnews/?&b=n202612250034",
-      "published_at": "2026-12-25T03:22:00+09:00",
-      "summary_for_post": "ダウ平均の終値は５万０５３９．１５ドル　４３２．６９ドル高　本日は短縮取引"
+      "title": "反落、薄商いのなか半導体関連が売られる",
+      "url": "https://kabutan.jp/news/marketnews/?&b=n202612251000",
+      "published_at": "2026-12-25T16:15:54+09:00",
+      "summary_for_post": "反落、薄商いのなか半導体関連が売られる"
     },
     {
       "category": "fx",
@@ -28,12 +20,12 @@
     {
       "category": "crypto",
       "source": "coinpost",
-      "title": "XRPやソラナの現物ETFは2026年も流入超、ビットコインは1.2億兆円流出",
-      "url": "https://coinpost.jp/?p=753642",
-      "published_at": "12/25 06:00",
-      "summary_for_post": "XRPやソラナの現物ETFは2026年も流入超、ビットコインは1.2億兆円流出"
+      "title": "ビットコイン、現物買い主導で5万ドルに迫る　メジャーSQの需給に注目",
+      "url": "https://coinpost.jp/?p=753671",
+      "published_at": "12/25 09:00",
+      "summary_for_post": "ビットコイン、現物買い主導で5万ドルに迫る　メジャーSQの需給に注目"
     }
   ],
-  "post_text": "・日経平均：3日ぶり反発、米株高を受け幅広く買われる\n・海外：ダウ平均の終値は５万０５３９．１５ドル　４３２．６９ドル高　本日は短縮取引\n・ドル円：NY外為：ドル軟調推移維持、株式市場は終了、債券も短縮取引\n・クリプト(12/25)：XRPやソラナの現物ETFは2026年も流入超、ビットコインは1.2億兆円流出",
+  "post_text": "・日経平均：反落、薄商いのなか半導体関連が売られる\n・海外：未取得\n・ドル円：NY外為：ドル軟調推移維持、株式市場は終了、債券も短縮取引\n・クリプト(12/25)：ビットコイン、現物買い主導で5万ドルに迫る　メジャーSQの需給に注目",
   "status": "ok"
 }
