@@ -1,21 +1,29 @@
 {
-  "generated_at": "2026-12-28T06:10:13+09:00",
+  "generated_at": "2026-12-29T06:10:12+09:00",
   "items": [
     {
       "category": "nikkei",
       "source": "kabutan",
-      "title": "反落、薄商いのなか半導体関連が売られる",
-      "url": "https://kabutan.jp/news/marketnews/?&b=n202612251000",
-      "published_at": "2026-12-25T16:15:54+09:00",
-      "summary_for_post": "反落、薄商いのなか半導体関連が売られる"
+      "title": "続落、半導体関連の一角が売られ6万円割れ",
+      "url": "https://kabutan.jp/news/marketnews/?&b=n202612281009",
+      "published_at": "2026-12-28T18:09:09+09:00",
+      "summary_for_post": "続落、半導体関連の一角が売られ6万円割れ"
+    },
+    {
+      "category": "overseas",
+      "source": "kabutan",
+      "title": "ダウ平均は反落　米国がキューバに対する「精密攻撃」を実施＝米国株序盤",
+      "url": "https://kabutan.jp/news/marketnews/?&b=n202612290016",
+      "published_at": "2026-12-29T01:03:00+09:00",
+      "summary_for_post": "ダウ平均は反落　米国がキューバに対する「精密攻撃」を実施＝米国株序盤"
     },
     {
       "category": "fx",
       "source": "kabutan",
-      "title": "NY外為：ドル軟調推移維持、株式市場は終了、債券も短縮取引",
-      "url": "https://kabutan.jp/news/marketnews/?&b=n202612250035",
-      "published_at": "2026-12-25T03:34:12+09:00",
-      "summary_for_post": "NY外為：ドル軟調推移維持、株式市場は終了、債券も短縮取引"
+      "title": "NY外為：ドル一段高、米10年債利回りは5％台",
+      "url": "https://kabutan.jp/news/marketnews/?&b=n202612290030",
+      "published_at": "2026-12-29T03:20:30+09:00",
+      "summary_for_post": "NY外為：ドル一段高、米10年債利回りは5％台"
     },
     {
       "category": "crypto",
@@ -26,6 +34,6 @@
       "summary_for_post": "ビットコイン、暗号解読懸念後退で800万円台　年末の5万ドル突破が焦点"
     }
   ],
-  "post_text": "",
+  "post_text": "・日経平均：続落、半導体関連の一角が売られ6万円割れ\n・海外：ダウ平均は反落　米国がキューバに対する「精密攻撃」を実施＝米国株序盤\n・ドル円：NY外為：ドル一段高、米10年債利回りは5％台\n・クリプト(12/27)：ビットコイン、暗号解読懸念後退で800万円台　年末の5万ドル突破が焦点",
   "status": "ok"
 }
