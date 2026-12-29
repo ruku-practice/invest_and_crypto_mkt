@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T06:00:51+09:00",
+  "generated_at": "2026-12-30T06:00:46+09:00",
   "source": "web-fetch",
   "items": [
     {
@@ -4493,9 +4493,16 @@
         },
         {
           "date": "2026/12/28",
-          "value": 60010.1796875,
-          "change_from_base_pct": 80.2741,
-          "change_from_prev_pct": -0.3898,
+          "value": 59947.26953125,
+          "change_from_base_pct": 80.0852,
+          "change_from_prev_pct": -0.4943,
+          "fetched_at": "06:00"
+        },
+        {
+          "date": "2026/12/29",
+          "value": 60707.71875,
+          "change_from_base_pct": 82.3696,
+          "change_from_prev_pct": 1.2685,
           "fetched_at": "06:00"
         }
       ]
@@ -9127,9 +9134,16 @@
         },
         {
           "date": "2026/12/28",
-          "value": 50482.12890625,
-          "change_from_base_pct": 33.8515,
-          "change_from_prev_pct": -0.1128,
+          "value": 50481.921875,
+          "change_from_base_pct": 33.8509,
+          "change_from_prev_pct": -0.1132,
+          "fetched_at": "06:00"
+        },
+        {
+          "date": "2026/12/29",
+          "value": 50456.1796875,
+          "change_from_base_pct": 33.7827,
+          "change_from_prev_pct": -0.051,
           "fetched_at": "06:00"
         }
       ]
@@ -13761,9 +13775,16 @@
         },
         {
           "date": "2026/12/28",
-          "value": 7418.97998046875,
-          "change_from_base_pct": 56.4252,
-          "change_from_prev_pct": -0.1608,
+          "value": 7418.97021484375,
+          "change_from_base_pct": 56.425,
+          "change_from_prev_pct": -0.1609,
+          "fetched_at": "06:00"
+        },
+        {
+          "date": "2026/12/29",
+          "value": 7393.4599609375,
+          "change_from_base_pct": 55.8871,
+          "change_from_prev_pct": -0.3439,
           "fetched_at": "06:00"
         }
       ]
@@ -18395,9 +18416,16 @@
         },
         {
           "date": "2026/12/28",
-          "value": 17874.505859375,
-          "change_from_base_pct": 110.0343,
-          "change_from_prev_pct": -0.6245,
+          "value": 17886.990234375,
+          "change_from_base_pct": 110.181,
+          "change_from_prev_pct": -0.5551,
+          "fetched_at": "06:00"
+        },
+        {
+          "date": "2026/12/29",
+          "value": 17686.025390625,
+          "change_from_base_pct": 107.8195,
+          "change_from_prev_pct": -1.1235,
           "fetched_at": "06:00"
         }
       ]
@@ -23285,9 +23313,16 @@
         },
         {
           "date": "2026/12/28",
-          "value": 162.7270050048828,
-          "change_from_base_pct": 15.4485,
-          "change_from_prev_pct": 0.5673,
+          "value": 161.90699768066406,
+          "change_from_base_pct": 14.8668,
+          "change_from_prev_pct": 0.0661,
+          "fetched_at": "06:00"
+        },
+        {
+          "date": "2026/12/29",
+          "value": 162.70799255371094,
+          "change_from_base_pct": 15.435,
+          "change_from_prev_pct": 0.4947,
           "fetched_at": "06:00"
         }
       ]
@@ -28365,16 +28400,23 @@
         },
         {
           "date": "2026/12/28",
-          "value": 7915759.762526512,
-          "change_from_base_pct": 27.1511,
-          "change_from_prev_pct": -1.0035,
+          "value": 7927781.201027393,
+          "change_from_base_pct": 27.3442,
+          "change_from_prev_pct": -0.8532,
           "fetched_at": "06:00"
         },
         {
           "date": "2026/12/29",
-          "value": 7911342.0,
-          "change_from_base_pct": 27.0802,
-          "change_from_prev_pct": -1.7977,
+          "value": 7795333.459590435,
+          "change_from_base_pct": 25.2167,
+          "change_from_prev_pct": -1.6707,
+          "fetched_at": "06:00"
+        },
+        {
+          "date": "2026/12/30",
+          "value": 7796272.0,
+          "change_from_base_pct": 25.2318,
+          "change_from_prev_pct": -1.5184,
           "fetched_at": "06:00"
         }
       ]
@@ -33452,16 +33494,23 @@
         },
         {
           "date": "2026/12/28",
-          "value": 252979.2122451663,
-          "change_from_base_pct": -23.7015,
-          "change_from_prev_pct": -1.0029,
+          "value": 254661.84066151083,
+          "change_from_base_pct": -23.1941,
+          "change_from_prev_pct": -0.3444,
           "fetched_at": "06:00"
         },
         {
           "date": "2026/12/29",
-          "value": 252774.0,
-          "change_from_base_pct": -23.7634,
-          "change_from_prev_pct": -1.7789,
+          "value": 249567.29899136722,
+          "change_from_base_pct": -24.7306,
+          "change_from_prev_pct": -2.0005,
+          "fetched_at": "06:00"
+        },
+        {
+          "date": "2026/12/30",
+          "value": 249576.0,
+          "change_from_base_pct": -24.728,
+          "change_from_prev_pct": -1.3568,
           "fetched_at": "06:00"
         }
       ]
@@ -38539,16 +38588,23 @@
         },
         {
           "date": "2026/12/28",
-          "value": 9642.727319655009,
-          "change_from_base_pct": -37.5288,
-          "change_from_prev_pct": -1.1606,
+          "value": 9716.534612884745,
+          "change_from_base_pct": -37.0506,
+          "change_from_prev_pct": -0.404,
           "fetched_at": "06:00"
         },
         {
           "date": "2026/12/29",
-          "value": 9635.12,
-          "change_from_base_pct": -37.578,
-          "change_from_prev_pct": -1.5705,
+          "value": 9600.244201660156,
+          "change_from_base_pct": -37.804,
+          "change_from_prev_pct": -1.1968,
+          "fetched_at": "06:00"
+        },
+        {
+          "date": "2026/12/30",
+          "value": 9595.86,
+          "change_from_base_pct": -37.8324,
+          "change_from_prev_pct": -0.4935,
           "fetched_at": "06:00"
         }
       ]
@@ -39654,10 +39710,10 @@
           "fetched_at": "06:00"
         },
         {
-          "date": "2026/12/29",
-          "value": null,
-          "change_from_base_pct": null,
-          "change_from_prev_pct": null,
+          "date": "2026/12/30",
+          "value": 0.022271874626717036,
+          "change_from_base_pct": -16.8551,
+          "change_from_prev_pct": 3.2387,
           "fetched_at": "06:00"
         }
       ]
@@ -40675,7 +40731,14 @@
           "date": "2026/12/29",
           "value": 94.11843612916537,
           "change_from_base_pct": 72.2855,
-          "change_from_prev_pct": -0.071,
+          "change_from_prev_pct": 1.2465,
+          "fetched_at": "06:00"
+        },
+        {
+          "date": "2026/12/30",
+          "value": 93.44054554865019,
+          "change_from_base_pct": 71.0446,
+          "change_from_prev_pct": 0.0,
           "fetched_at": "06:00"
         }
       ]
