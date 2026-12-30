@@ -128,42 +128,42 @@
     }
   ],
   "news": {
-    "generated_at": "2026-12-30T06:10:10+09:00",
+    "generated_at": "2026-12-31T06:10:14+09:00",
     "items": [
       {
         "category": "nikkei",
         "source": "kabutan",
-        "title": "3日ぶり反発、半導体関連中心に買い優勢",
-        "url": "https://kabutan.jp/news/marketnews/?&b=n202612290937",
-        "published_at": "2026-12-29T18:16:52+09:00",
-        "summary_for_post": "3日ぶり反発、半導体関連中心に買い優勢"
+        "title": "続伸、非AI株が買われ6万1000円台を回復",
+        "url": "https://kabutan.jp/news/marketnews/?&b=n202612300915",
+        "published_at": "2026-12-30T16:49:38+09:00",
+        "summary_for_post": "続伸、非AI株が買われ6万1000円台を回復"
       },
       {
         "category": "overseas",
         "source": "kabutan",
-        "title": "ダウ平均、ナスダックとも上値の重い展開　キューバの地政学リスクはひとまず消化＝米国株序盤",
-        "url": "https://kabutan.jp/news/marketnews/?&b=n202612300015",
-        "published_at": "2026-12-30T00:42:00+09:00",
-        "summary_for_post": "ダウ平均、ナスダックとも上値の重い展開　キューバの地政学リスクはひとまず消化＝米国株序盤"
+        "title": "ダウ平均は横ばいで始まる　ナスダックも横ばい＝米国株オープン",
+        "url": "https://kabutan.jp/news/marketnews/?&b=n202612301069",
+        "published_at": "2026-12-30T23:36:00+09:00",
+        "summary_for_post": "ダウ平均は横ばいで始まる　ナスダックも横ばい＝米国株オープン"
       },
       {
         "category": "fx",
         "source": "kabutan",
-        "title": "NY外為：ドル底堅い、米7年債入札は低調",
-        "url": "https://kabutan.jp/news/marketnews/?&b=n202612300034",
-        "published_at": "2026-12-30T03:20:51+09:00",
-        "summary_for_post": "NY外為：ドル底堅い、米7年債入札は低調"
+        "title": "NY外為：円高値圏、円安是正介入警戒感や原油安",
+        "url": "https://kabutan.jp/news/marketnews/?&b=n202612310024",
+        "published_at": "2026-12-31T01:36:20+09:00",
+        "summary_for_post": "NY外為：円高値圏、円安是正介入警戒感や原油安"
       },
       {
         "category": "crypto",
         "source": "coinpost",
-        "title": "ビットコイン、暗号解読懸念後退で800万円台　年末の5万ドル突破が焦点",
-        "url": "https://coinpost.jp/?p=753858",
-        "published_at": "12/27 11:30",
-        "summary_for_post": "ビットコイン、暗号解読懸念後退で800万円台　年末の5万ドル突破が焦点"
+        "title": "2027年のビットコイン価格、6〜9万ドルで推移と予想＝コインシェアーズ",
+        "url": "https://coinpost.jp/?p=750466",
+        "published_at": "12/30 09:00",
+        "summary_for_post": "2027年のビットコイン価格、6〜9万ドルで推移と予想＝コインシェアーズ"
       }
     ],
-    "post_text": "・日経平均：3日ぶり反発、半導体関連中心に買い優勢\n・海外：ダウ平均、ナスダックとも上値の重い展開　キューバの地政学リスクはひとまず消化＝米国株序盤\n・ドル円：NY外為：ドル底堅い、米7年債入札は低調\n・クリプト(12/27)：ビットコイン、暗号解読懸念後退で800万円台　年末の5万ドル突破が焦点",
+    "post_text": "・日経平均：続伸、非AI株が買われ6万1000円台を回復\n・海外：ダウ平均は横ばいで始まる　ナスダックも横ばい＝米国株オープン\n・ドル円：NY外為：円高値圏、円安是正介入警戒感や原油安\n・クリプト(12/30)：2027年のビットコイン価格、6〜9万ドルで推移と予想＝コインシェアーズ",
     "status": "ok"
   }
 }
