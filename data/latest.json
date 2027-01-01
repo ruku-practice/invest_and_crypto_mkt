@@ -128,23 +128,15 @@
     }
   ],
   "news": {
-    "generated_at": "2027-01-01T06:10:26+09:00",
+    "generated_at": "2027-01-02T06:10:10+09:00",
     "items": [
-      {
-        "category": "nikkei",
-        "source": "kabutan",
-        "title": "続伸、非AI株が買われ6万1000円台を回復",
-        "url": "https://kabutan.jp/news/marketnews/?&b=n202612300915",
-        "published_at": "2026-12-30T16:49:38+09:00",
-        "summary_for_post": "続伸、非AI株が買われ6万1000円台を回復"
-      },
       {
         "category": "overseas",
         "source": "kabutan",
-        "title": "ダウ平均は下落して始まる　１８０ドル安　ナスダックも下落＝米国株オープン",
-        "url": "https://kabutan.jp/news/marketnews/?&b=n202612310176",
-        "published_at": "2026-12-31T23:33:00+09:00",
-        "summary_for_post": "ダウ平均は下落して始まる　１８０ドル安　ナスダックも下落＝米国株オープン"
+        "title": "ダウ平均、ナスダックとも４日続落　イランや対中政策へのリスクを改めて意識",
+        "url": "https://kabutan.jp/news/marketnews/?&b=n202701010055",
+        "published_at": "2027-01-01T06:32:00+09:00",
+        "summary_for_post": "ダウ平均、ナスダックとも４日続落　イランや対中政策へのリスクを改めて意識"
       },
       {
         "category": "fx",
@@ -157,13 +149,13 @@
       {
         "category": "crypto",
         "source": "coinpost",
-        "title": "Delphi Digitalの2027年の仮想通貨市場展望、ビットコインは量子・AIリスクが重しに",
-        "url": "https://coinpost.jp/?p=752740",
-        "published_at": "12/31 14:00",
-        "summary_for_post": "Delphi Digitalの2027年の仮想通貨市場展望、ビットコインは量子・AIリスクが重しに"
+        "title": "ストラテジーのビットコイン保有量、2026年に18万2500BTC増加し発行上限の4％超に",
+        "url": "https://coinpost.jp/?p=754079",
+        "published_at": "01/02 05:50",
+        "summary_for_post": "ストラテジーのビットコイン保有量、2026年に18万2500BTC増加し発行上限の4％超に"
       }
     ],
-    "post_text": "・日経平均：続伸、非AI株が買われ6万1000円台を回復\n・海外：ダウ平均は下落して始まる　１８０ドル安　ナスダックも下落＝米国株オープン\n・ドル円：NY外為：円高値圏、円安是正介入警戒感や原油安\n・クリプト(12/31)：Delphi Digitalの2027年の仮想通貨市場展望、ビットコインは量子・AIリスクが重しに",
+    "post_text": "・日経平均：未取得\n・海外：ダウ平均、ナスダックとも４日続落　イランや対中政策へのリスクを改めて意識\n・ドル円：NY外為：円高値圏、円安是正介入警戒感や原油安\n・クリプト(01/02)：ストラテジーのビットコイン保有量、2026年に18万2500BTC増加し発行上限の4％超に",
     "status": "ok"
   }
 }
